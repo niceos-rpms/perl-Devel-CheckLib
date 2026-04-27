@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Devel-CheckLib-1.16.tar.gz",
+      "gost12": "58d60b1be56f7e57a2dc9bc1779455be41bf935f9ebc91690d4d95f403076e39",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Devel-CheckLib-1.16.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Devel/Devel-CheckLib-1.16.tar.gz",
+      "sha256": "869d38c258e646dcef676609f0dd7ca90f085f56cf6fd7001b019a5d5b831fca",
+      "size": 15863,
+      "token": "https://cpan.metacpan.org/modules/by-module/Devel/Devel-CheckLib-1.16.tar.gz",
+      "wanted": "Devel-CheckLib-1.16.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Devel-CheckLib",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.16-1",
+    "name": "perl-Devel-CheckLib",
+    "release": "1",
+    "version": "1.16"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Devel-CheckLib.spec",
+    "gost12": "7d718a65bb6d9bb5e53d95b309e61d7d6eb2b1c6c72b67fbd84687afe85bcd32",
+    "preprocessed_sha256": "5085672878d952d32628850eca620fc37c7b8893b0338317b1496c50c9e79962",
+    "sha256": "055ec0b4e1d66bb2592e497e65bb135781420d5f6d513b2f23c8dcb9c6b300f1"
+  }
+}

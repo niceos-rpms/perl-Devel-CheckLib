@@ -1,0 +1,116 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-devel-checklib:perl-devel-checklib:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "gcc",
+      "make",
+      "perl",
+      "perl(Capture::Tiny)",
+      "perl(Config)",
+      "perl(Cwd)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(File::Spec)",
+      "perl(File::Spec::Functions)",
+      "perl(File::Temp) >= 0.16",
+      "perl(IO::File)",
+      "perl(Test::More) >= 0.88",
+      "perl(Text::ParseWords)",
+      "perl(blib)",
+      "perl(lib)"
+    ],
+    "Requires": [
+      "gcc",
+      "perl-Devel-CheckLib = 1.16-1",
+      "perl-Test-Harness"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Devel-CheckLib@1.16-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "fa14405348aaf4f73c664c8792bfc345dae44eda62b859fe685bf737ffccc5d1",
+  "metadata_format": 2,
+  "package_dir": "perl-Devel-CheckLib",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Devel-CheckLib.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Devel-CheckLib-1.16.tar.gz",
+        "gost12": "58d60b1be56f7e57a2dc9bc1779455be41bf935f9ebc91690d4d95f403076e39",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Devel-CheckLib-1.16.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Devel/Devel-CheckLib-1.16.tar.gz",
+        "sha256": "869d38c258e646dcef676609f0dd7ca90f085f56cf6fd7001b019a5d5b831fca",
+        "size": 15863,
+        "token": "https://cpan.metacpan.org/modules/by-module/Devel/Devel-CheckLib-1.16.tar.gz",
+        "wanted": "Devel-CheckLib-1.16.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.16-1",
+    "gost12": "7d718a65bb6d9bb5e53d95b309e61d7d6eb2b1c6c72b67fbd84687afe85bcd32",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Devel-CheckLib",
+    "preprocessed_sha256": "5085672878d952d32628850eca620fc37c7b8893b0338317b1496c50c9e79962",
+    "release": "1",
+    "sha256": "055ec0b4e1d66bb2592e497e65bb135781420d5f6d513b2f23c8dcb9c6b300f1",
+    "summary": "Check for the presence of libraries and header files for Perl modules",
+    "url": "https://metacpan.org/release/Devel-CheckLib",
+    "version": "1.16"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
